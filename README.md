@@ -36,5 +36,3 @@ cd time-series-explore
 pip install -r requirements.txt
 jupyter lab
 ```
-
-These notebooks are for learning, not investment advice.
