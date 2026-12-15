@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+.claude/settings.local.json
+__pycache__/
+.venv/
+venv/
