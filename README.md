@@ -7,10 +7,10 @@ Examples of simple time series models, applied to daily S&P 500 returns.
 | Notebook | Method | What it shows |
 |---|---|---|
 | [01_ar_model](01_ar_model.ipynb) | AR(p) | Stationarity, lag selection, residual checks, one-step forecasts |
-| [02_ma_model](02_ma_model.ipynb) | MA(q) | Modelling shocks instead of returns; why MA(1) ≈ AR(1) here |
+| [02_ma_model](02_ma_model.ipynb) | MA(q) | Modeling shocks instead of returns; why MA(1) ≈ AR(1) here |
 | [03_arma_model](03_arma_model.ipynb) | ARMA, ARIMA | Choosing (p, q), spotting overfitting, forecasting prices |
 | [04_arch_model](04_arch_model.ipynb) | ARCH, GARCH | Engle's LM test, volatility forecasts, comparison with the VIX |
-| [05_t_mixture](05_t_mixture.ipynb) | Student-t mixture | Modelling the shape of the return distribution |
+| [05_t_mixture](05_t_mixture.ipynb) | Student-t mixture | Modeling the shape of the return distribution |
 
 ## Main findings
 
